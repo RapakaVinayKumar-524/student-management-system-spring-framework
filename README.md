@@ -139,6 +139,6 @@ git clone https://github.com/TEJA-1PER/student-management-system-spring-framewor
 
 ## Author
 
-Teja Chinthakindi
+Rapaka Vinay Kumar
 
 
