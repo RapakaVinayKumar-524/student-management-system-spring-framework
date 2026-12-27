@@ -106,7 +106,7 @@ The project also demonstrates automatic bean discovery using
 
 1. Install JDK 17 and Maven.
 2. Clone the repository.
-git clone https://github.com/TEJA-1PER/student-management-system-spring-framework.git
+git clone https://github.com/RapakaVinayKumar-524/student-management-system-spring-framework.git
 4. Import the project into Eclipse as a Maven project.
 5. Update Maven dependencies.
 6. Open Main.java.
